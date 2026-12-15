@@ -2,8 +2,6 @@
 
 Capstone project (AI in Cyber Security). This folder contains a design report and a working prototype for a mid-sized enterprise.
 
-**Main deliverable:** [report/Capstone_Report.pdf](report/Capstone_Report.pdf). The same report is also available as [Word](report/Capstone_Report.docx) and [Markdown](report/Capstone_Report.md). To rebuild the PDF, run `python report/build_report.py` and then `python report/build_pdf.py`.
-
 ## What the system does
 
 1. **Ingests** raw firewall/NetFlow, DNS, identity (IdP/VPN) and EDR logs. It validates them and replaces user and host names with HMAC tokens (pseudonymisation).
